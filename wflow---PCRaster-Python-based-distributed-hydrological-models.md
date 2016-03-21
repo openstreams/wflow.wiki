@@ -7,7 +7,8 @@ The models are programmed python using the pcraster python extension. As such, t
 
 # Documentation
 
-See http://wflow.readthedocs.org/en/latest/
+* Reference documentation can be found here: See http://wflow.readthedocs.org/en/latest/
+
 
 
 
